@@ -1,0 +1,20 @@
+{
+  "name": "dvc",
+  "package": "dvc",
+  "version": "1.0.0",
+  "title": "مكتبة dvc — إدارة إصدارات البيانات وخطوط التعلم الآلي للغة APL",
+  "description": "إدارة إصدارات البيانات وخطوط التعلم الآلي. كلمات عربية للغة APL تلف حزمة dvc.",
+  "entry": "dvc_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dvc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dvc"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dvc"
+}
